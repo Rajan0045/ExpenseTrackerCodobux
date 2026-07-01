@@ -11,6 +11,32 @@
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		753262258C9D4875AEE5957A /* Manrope-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2316265F5EAA4E108F1D87C6 /* Manrope-Bold.ttf */; };
+		A8D659F3D86644F6B5A5FEFF /* AntDesign.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C22938AA86A34D2EA4CFD34E /* AntDesign.ttf */; };
+		7D3FEE76D0D44FA88298D68C /* Manrope-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = AA1D5ACF7B7944E7B356D2C2 /* Manrope-ExtraBold.ttf */; };
+		8B20730F38F243AEA7A80ACB /* Manrope-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E858208587DE4D1EAE71CC96 /* Manrope-ExtraLight.ttf */; };
+		C28FD590B1A1470994C7F7EF /* Entypo.ttf in Resources */ = {isa = PBXBuildFile; fileRef = ED615B364DE84A3B8A7499AA /* Entypo.ttf */; };
+		E60339B636C44078A70885EF /* Manrope-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D8F360F8EA5C4263B8934352 /* Manrope-Light.ttf */; };
+		223FA03451C743A7B577F6ED /* EvilIcons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A1D77DCC934B45848111B984 /* EvilIcons.ttf */; };
+		87B2B78D8E9A4270A4BE27C6 /* Manrope-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4951E7B5EA3045699B63B75C /* Manrope-Medium.ttf */; };
+		A70BC03713DF46A2AFE7DF12 /* Feather.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CAC4A96998474FAB94D38A4E /* Feather.ttf */; };
+		11605A35D1C04DA7BD1D629B /* FontAwesome.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5D423C65266D408F98D70CBC /* FontAwesome.ttf */; };
+		0EA8F501A2984A7A83831641 /* Manrope-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C146B0B2BCDC4EB6BE8E7ED2 /* Manrope-Regular.ttf */; };
+		2FF4A29EDE864ED59A5D8409 /* FontAwesome5_Brands.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F84A3515D5514BAEA4389270 /* FontAwesome5_Brands.ttf */; };
+		9B63127C8EC84AAFA5622A76 /* Manrope-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 37B29DF5720A48F3A1937E9C /* Manrope-SemiBold.ttf */; };
+		E5D9D4D8F2E84915801DF3B1 /* FontAwesome5_Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BC6AB9DBC208408DA1EFC29D /* FontAwesome5_Regular.ttf */; };
+		9F10CE74AFCF400087D714F5 /* FontAwesome5_Solid.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 17EB0F75B9984223B0912521 /* FontAwesome5_Solid.ttf */; };
+		B652111D61C9471E9506CDB2 /* FontAwesome6_Brands.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D4B8DAB80FBA42A68C868CDC /* FontAwesome6_Brands.ttf */; };
+		C86F0FCDAD2045948EBADBBD /* FontAwesome6_Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 51B40002B1F444859CEEACF6 /* FontAwesome6_Regular.ttf */; };
+		4EA08718DE254862BE0085CF /* FontAwesome6_Solid.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 01724BC3CC894B9D9466E25A /* FontAwesome6_Solid.ttf */; };
+		4F65EBACE1A541D280433BC3 /* Fontisto.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B013E28A94944416A58847E6 /* Fontisto.ttf */; };
+		B37FAC65C22D4687BC2A85C7 /* Foundation.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 97DBD209A8654A689B522D2B /* Foundation.ttf */; };
+		EEDC987C55774E04AC2BBD94 /* Ionicons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 44AF1B62BF9842A8B7D6366B /* Ionicons.ttf */; };
+		987820C4774E4A3E8490EB63 /* MaterialCommunityIcons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = AD3689E78402483E9D2FEABE /* MaterialCommunityIcons.ttf */; };
+		0451F60C2DB748C7AC7CE4FF /* MaterialIcons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3F0ED623BC5B4E9CA5027233 /* MaterialIcons.ttf */; };
+		88A6AE133A2845C6987DEB09 /* Octicons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 83F7000339404316B9BB8BD2 /* Octicons.ttf */; };
+		F1730CBBD8D448A791C9CEE7 /* SimpleLineIcons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 77795EABF3BE4F91BA89B468 /* SimpleLineIcons.ttf */; };
+		3C476566F06A45648E6D47D2 /* Zocial.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7FE4F06FCBA74C719A9D3AE7 /* Zocial.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +50,32 @@
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = ExpenseTrackerCodobux/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = ExpenseTrackerCodobux/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		2316265F5EAA4E108F1D87C6 /* Manrope-Bold.ttf */ = {isa = PBXFileReference; name = "Manrope-Bold.ttf"; path = "../source/assets/fonts/Manrope-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C22938AA86A34D2EA4CFD34E /* AntDesign.ttf */ = {isa = PBXFileReference; name = "AntDesign.ttf"; path = "../source/assets/vector-icons/AntDesign.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		AA1D5ACF7B7944E7B356D2C2 /* Manrope-ExtraBold.ttf */ = {isa = PBXFileReference; name = "Manrope-ExtraBold.ttf"; path = "../source/assets/fonts/Manrope-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		E858208587DE4D1EAE71CC96 /* Manrope-ExtraLight.ttf */ = {isa = PBXFileReference; name = "Manrope-ExtraLight.ttf"; path = "../source/assets/fonts/Manrope-ExtraLight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		ED615B364DE84A3B8A7499AA /* Entypo.ttf */ = {isa = PBXFileReference; name = "Entypo.ttf"; path = "../source/assets/vector-icons/Entypo.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D8F360F8EA5C4263B8934352 /* Manrope-Light.ttf */ = {isa = PBXFileReference; name = "Manrope-Light.ttf"; path = "../source/assets/fonts/Manrope-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A1D77DCC934B45848111B984 /* EvilIcons.ttf */ = {isa = PBXFileReference; name = "EvilIcons.ttf"; path = "../source/assets/vector-icons/EvilIcons.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		4951E7B5EA3045699B63B75C /* Manrope-Medium.ttf */ = {isa = PBXFileReference; name = "Manrope-Medium.ttf"; path = "../source/assets/fonts/Manrope-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		CAC4A96998474FAB94D38A4E /* Feather.ttf */ = {isa = PBXFileReference; name = "Feather.ttf"; path = "../source/assets/vector-icons/Feather.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		5D423C65266D408F98D70CBC /* FontAwesome.ttf */ = {isa = PBXFileReference; name = "FontAwesome.ttf"; path = "../source/assets/vector-icons/FontAwesome.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C146B0B2BCDC4EB6BE8E7ED2 /* Manrope-Regular.ttf */ = {isa = PBXFileReference; name = "Manrope-Regular.ttf"; path = "../source/assets/fonts/Manrope-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		F84A3515D5514BAEA4389270 /* FontAwesome5_Brands.ttf */ = {isa = PBXFileReference; name = "FontAwesome5_Brands.ttf"; path = "../source/assets/vector-icons/FontAwesome5_Brands.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		37B29DF5720A48F3A1937E9C /* Manrope-SemiBold.ttf */ = {isa = PBXFileReference; name = "Manrope-SemiBold.ttf"; path = "../source/assets/fonts/Manrope-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		BC6AB9DBC208408DA1EFC29D /* FontAwesome5_Regular.ttf */ = {isa = PBXFileReference; name = "FontAwesome5_Regular.ttf"; path = "../source/assets/vector-icons/FontAwesome5_Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		17EB0F75B9984223B0912521 /* FontAwesome5_Solid.ttf */ = {isa = PBXFileReference; name = "FontAwesome5_Solid.ttf"; path = "../source/assets/vector-icons/FontAwesome5_Solid.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D4B8DAB80FBA42A68C868CDC /* FontAwesome6_Brands.ttf */ = {isa = PBXFileReference; name = "FontAwesome6_Brands.ttf"; path = "../source/assets/vector-icons/FontAwesome6_Brands.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		51B40002B1F444859CEEACF6 /* FontAwesome6_Regular.ttf */ = {isa = PBXFileReference; name = "FontAwesome6_Regular.ttf"; path = "../source/assets/vector-icons/FontAwesome6_Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		01724BC3CC894B9D9466E25A /* FontAwesome6_Solid.ttf */ = {isa = PBXFileReference; name = "FontAwesome6_Solid.ttf"; path = "../source/assets/vector-icons/FontAwesome6_Solid.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B013E28A94944416A58847E6 /* Fontisto.ttf */ = {isa = PBXFileReference; name = "Fontisto.ttf"; path = "../source/assets/vector-icons/Fontisto.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		97DBD209A8654A689B522D2B /* Foundation.ttf */ = {isa = PBXFileReference; name = "Foundation.ttf"; path = "../source/assets/vector-icons/Foundation.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		44AF1B62BF9842A8B7D6366B /* Ionicons.ttf */ = {isa = PBXFileReference; name = "Ionicons.ttf"; path = "../source/assets/vector-icons/Ionicons.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		AD3689E78402483E9D2FEABE /* MaterialCommunityIcons.ttf */ = {isa = PBXFileReference; name = "MaterialCommunityIcons.ttf"; path = "../source/assets/vector-icons/MaterialCommunityIcons.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		3F0ED623BC5B4E9CA5027233 /* MaterialIcons.ttf */ = {isa = PBXFileReference; name = "MaterialIcons.ttf"; path = "../source/assets/vector-icons/MaterialIcons.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		83F7000339404316B9BB8BD2 /* Octicons.ttf */ = {isa = PBXFileReference; name = "Octicons.ttf"; path = "../source/assets/vector-icons/Octicons.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		77795EABF3BE4F91BA89B468 /* SimpleLineIcons.ttf */ = {isa = PBXFileReference; name = "SimpleLineIcons.ttf"; path = "../source/assets/vector-icons/SimpleLineIcons.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		7FE4F06FCBA74C719A9D3AE7 /* Zocial.ttf */ = {isa = PBXFileReference; name = "Zocial.ttf"; path = "../source/assets/vector-icons/Zocial.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -74,6 +126,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				CB86817811B142C48744E43C /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -96,6 +149,40 @@
 			);
 			path = Pods;
 			sourceTree = "<group>";
+		};
+		CB86817811B142C48744E43C /* Resources */ = {
+			isa = "PBXGroup";
+			children = (
+				2316265F5EAA4E108F1D87C6 /* Manrope-Bold.ttf */,
+				C22938AA86A34D2EA4CFD34E /* AntDesign.ttf */,
+				AA1D5ACF7B7944E7B356D2C2 /* Manrope-ExtraBold.ttf */,
+				E858208587DE4D1EAE71CC96 /* Manrope-ExtraLight.ttf */,
+				ED615B364DE84A3B8A7499AA /* Entypo.ttf */,
+				D8F360F8EA5C4263B8934352 /* Manrope-Light.ttf */,
+				A1D77DCC934B45848111B984 /* EvilIcons.ttf */,
+				4951E7B5EA3045699B63B75C /* Manrope-Medium.ttf */,
+				CAC4A96998474FAB94D38A4E /* Feather.ttf */,
+				5D423C65266D408F98D70CBC /* FontAwesome.ttf */,
+				C146B0B2BCDC4EB6BE8E7ED2 /* Manrope-Regular.ttf */,
+				F84A3515D5514BAEA4389270 /* FontAwesome5_Brands.ttf */,
+				37B29DF5720A48F3A1937E9C /* Manrope-SemiBold.ttf */,
+				BC6AB9DBC208408DA1EFC29D /* FontAwesome5_Regular.ttf */,
+				17EB0F75B9984223B0912521 /* FontAwesome5_Solid.ttf */,
+				D4B8DAB80FBA42A68C868CDC /* FontAwesome6_Brands.ttf */,
+				51B40002B1F444859CEEACF6 /* FontAwesome6_Regular.ttf */,
+				01724BC3CC894B9D9466E25A /* FontAwesome6_Solid.ttf */,
+				B013E28A94944416A58847E6 /* Fontisto.ttf */,
+				97DBD209A8654A689B522D2B /* Foundation.ttf */,
+				44AF1B62BF9842A8B7D6366B /* Ionicons.ttf */,
+				AD3689E78402483E9D2FEABE /* MaterialCommunityIcons.ttf */,
+				3F0ED623BC5B4E9CA5027233 /* MaterialIcons.ttf */,
+				83F7000339404316B9BB8BD2 /* Octicons.ttf */,
+				77795EABF3BE4F91BA89B468 /* SimpleLineIcons.ttf */,
+				7FE4F06FCBA74C719A9D3AE7 /* Zocial.ttf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+			path = "";
 		};
 /* End PBXGroup section */
 
@@ -159,6 +246,32 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				753262258C9D4875AEE5957A /* Manrope-Bold.ttf in Resources */,
+				A8D659F3D86644F6B5A5FEFF /* AntDesign.ttf in Resources */,
+				7D3FEE76D0D44FA88298D68C /* Manrope-ExtraBold.ttf in Resources */,
+				8B20730F38F243AEA7A80ACB /* Manrope-ExtraLight.ttf in Resources */,
+				C28FD590B1A1470994C7F7EF /* Entypo.ttf in Resources */,
+				E60339B636C44078A70885EF /* Manrope-Light.ttf in Resources */,
+				223FA03451C743A7B577F6ED /* EvilIcons.ttf in Resources */,
+				87B2B78D8E9A4270A4BE27C6 /* Manrope-Medium.ttf in Resources */,
+				A70BC03713DF46A2AFE7DF12 /* Feather.ttf in Resources */,
+				11605A35D1C04DA7BD1D629B /* FontAwesome.ttf in Resources */,
+				0EA8F501A2984A7A83831641 /* Manrope-Regular.ttf in Resources */,
+				2FF4A29EDE864ED59A5D8409 /* FontAwesome5_Brands.ttf in Resources */,
+				9B63127C8EC84AAFA5622A76 /* Manrope-SemiBold.ttf in Resources */,
+				E5D9D4D8F2E84915801DF3B1 /* FontAwesome5_Regular.ttf in Resources */,
+				9F10CE74AFCF400087D714F5 /* FontAwesome5_Solid.ttf in Resources */,
+				B652111D61C9471E9506CDB2 /* FontAwesome6_Brands.ttf in Resources */,
+				C86F0FCDAD2045948EBADBBD /* FontAwesome6_Regular.ttf in Resources */,
+				4EA08718DE254862BE0085CF /* FontAwesome6_Solid.ttf in Resources */,
+				4F65EBACE1A541D280433BC3 /* Fontisto.ttf in Resources */,
+				B37FAC65C22D4687BC2A85C7 /* Foundation.ttf in Resources */,
+				EEDC987C55774E04AC2BBD94 /* Ionicons.ttf in Resources */,
+				987820C4774E4A3E8490EB63 /* MaterialCommunityIcons.ttf in Resources */,
+				0451F60C2DB748C7AC7CE4FF /* MaterialIcons.ttf in Resources */,
+				88A6AE133A2845C6987DEB09 /* Octicons.ttf in Resources */,
+				F1730CBBD8D448A791C9CEE7 /* SimpleLineIcons.ttf in Resources */,
+				3C476566F06A45648E6D47D2 /* Zocial.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
