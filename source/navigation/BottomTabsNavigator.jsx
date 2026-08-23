@@ -2,8 +2,9 @@ import React from "react";
 import { Platform, StyleSheet, Vibration, View } from "react-native";
 import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 import Ionicons from "react-native-vector-icons/Ionicons";
-import Home from "../app/screens/home";
-// import Header from "../app/components/header/Header";
+import Home from "../app/screens/home/index";
+import Analytics from "../app/screens/Analytics/index"
+ // import Header from "../app/components/header/Header";
 import { colors } from "../assets/styles/Colors";
 import { Font } from "../assets/styles/FontsFamily";
 import { dpFont, dpHeight, dpSpacing, dpWidth } from "../assets/styles/Sizes";
